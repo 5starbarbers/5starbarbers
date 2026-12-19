@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>5 Star Barbers | Barber in Failsworth, Manchester</title>
+<meta name="claude:search" content="Website for 5 Star Barbers, a barbershop at 718 Oldham Rd, Failsworth, Manchester. Lists ten services without prices, daily opening hours with today highlighted, and Google Maps directions. Dark charcoal and gold barbershop look.">
+<meta name="description" content="5 Star Barbers, 718 Oldham Rd, Failsworth, Manchester M35 9FD. Rated 4.7 stars across 100 Google reviews. Walk-ins welcome.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#09090B', card:'#18181B', gold:'#D97706' },
+  fontFamily: { head:['Oswald','Impact','sans-serif'], body:['Inter','system-ui','sans-serif'] }
+}}};
+</script>
+<style>
+  :root { --ink:#09090B; --card:#18181B; --gold:#D97706; --line:rgba(217,119,6,.3);
+    box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:dark; }
+  html { scroll-behavior:smooth; scroll-padding-top:calc(76px + env(safe-area-inset-top,0px)); }
+  body { background:var(--ink); color:#e4e4e7; margin:0; }
+  body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:rgba(9,9,11,.95); z-index:60; }
+  .gold-border { border:1px solid var(--line); }
+  .hero { background:
+    radial-gradient(circle at 80% 10%, rgba(217,119,6,.18), transparent 45%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,.02) 0 14px, transparent 14px 28px), var(--ink); }
+  .svc { transition:transform .2s, border-color .2s; }
+  .svc:hover { transform:translateY(-3px); border-color:var(--gold); }
+</style>
+</head>
+<body class="font-body antialiased">
+
+<header class="sticky z-50 bg-ink/95 backdrop-blur border-b border-gold/30" style="top:env(safe-area-inset-top,0px)">
+  <nav class="max-w-6xl mx-auto px-4 h-[68px] flex items-center justify-between">
+    <a href="#top" class="font-head text-xl sm:text-2xl tracking-[.18em] text-white font-bold">5 STAR <span class="text-gold">BARBERS</span></a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#services" class="hover:text-gold transition">Services</a>
+      <a href="#hours" class="hover:text-gold transition">Opening Hours</a>
+      <a href="#location" class="hover:text-gold transition">Location</a>
+      <a data-maps href="#" target="_blank" rel="noopener" class="bg-gold text-black font-semibold px-4 py-2 rounded hover:bg-amber-500 transition">Get Directions</a>
+    </div>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden p-2 text-white">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="menuIcon" d="M4 7h18M4 13h18M4 19h18"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-gold/30 bg-ink px-4 pb-4">
+    <a href="#services" class="block py-3 border-b border-white/5">Services</a>
+    <a href="#hours" class="block py-3 border-b border-white/5">Opening Hours</a>
+    <a href="#location" class="block py-3 border-b border-white/5">Location</a>
+    <a data-maps href="#" target="_blank" rel="noopener" class="block mt-4 text-center bg-gold text-black font-semibold py-3 rounded">Get Directions</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="max-w-6xl mx-auto px-4 py-20 sm:py-28">
+    <div class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 gold-border bg-card/80 rounded-full px-4 py-2 text-xs sm:text-sm">
+      <span class="text-gold font-semibold">4.7★ Rated on Google (100 Reviews)</span><span class="text-zinc-500">•</span><span>Failsworth, Manchester</span>
+    </div>
+    <h1 class="font-head text-4xl sm:text-6xl lg:text-7xl text-white font-bold leading-[1.05] mt-6 max-w-4xl uppercase">Sharp Cuts, Shaves &amp; Grooming in <span class="text-gold">Failsworth</span></h1>
+    <p class="mt-6 text-lg text-zinc-300 max-w-2xl">Walk-ins welcome at 718 Oldham Rd. Rated 4.7 stars across 100 Google reviews.</p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-3">
+      <a href="#services" class="text-center bg-gold text-black font-semibold px-7 py-3.5 rounded hover:bg-amber-500 transition">View Services</a>
+      <a data-maps href="#" target="_blank" rel="noopener" class="text-center gold-border text-white font-semibold px-7 py-3.5 rounded hover:bg-gold/10 transition">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">What We Do</p>
+    <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">Services</h2>
+    <div id="grid" class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<section id="hours" class="py-20 bg-card/40 border-y border-gold/20">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="flex items-center justify-between flex-wrap gap-3">
+      <div>
+        <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">Visit Us</p>
+        <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">Opening Hours</h2>
+      </div>
+      <span id="status" class="text-xs font-semibold px-3 py-1 rounded-full bg-zinc-800 text-zinc-300">Checking…</span>
+    </div>
+    <table class="w-full mt-8 gold-border bg-card rounded-xl overflow-hidden text-left">
+      <tbody id="hoursBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="location" class="py-20">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">Find Us</p>
+    <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">Location</h2>
+    <div class="mt-8 gold-border bg-card rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+      <div class="flex gap-4">
+        <svg class="w-7 h-7 text-gold shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <address class="not-italic text-lg text-white leading-relaxed">5 Star Barbers<br><span class="text-zinc-300">718 Oldham Rd, Failsworth<br>Manchester M35 9FD</span></address>
+      </div>
+      <a data-maps href="#" target="_blank" rel="noopener" class="text-center bg-gold text-black font-semibold px-6 py-3 rounded hover:bg-amber-500 transition whitespace-nowrap">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-gold/30 bg-card/60">
+  <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col sm:flex-row justify-between gap-4 text-sm text-zinc-400">
+    <div><span class="font-head tracking-[.18em] text-white font-bold">5 STAR <span class="text-gold">BARBERS</span></span><br>718 Oldham Rd, Failsworth, Manchester M35 9FD</div>
+    <a href="#top" class="hover:text-gold self-start sm:self-end">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+const MAPS = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("718 Oldham Rd, Failsworth, Manchester M35 9FD");
+document.querySelectorAll("[data-maps]").forEach(a => a.href = MAPS);
+
+// Icons are simple stroke paths; each service: [name, description, icon markup]
+const I = p => `<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const SERVICES = [
+  ["Scissor Cut", "A precise, tailored cut finished with scissors.", I('<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/>')],
+  ["Long Haircut", "Shaping and styling for longer lengths.", I('<path d="M8 3c-2 4-2 9 0 13M16 3c2 4 2 9 0 13M12 3v16M5 21c3-2 11-2 14 0"/>')],
+  ["Hair Shape-Up", "A clean, defined hairline and edges.", I('<path d="M4 14c0-6 3-9 8-9s8 3 8 9M4 14v5h16v-5M8 14h8"/>')],
+  ["Head Shave", "A smooth, close shave of the whole head.", I('<circle cx="12" cy="12" r="8"/><path d="M8.5 8.5c1-1.2 2.3-1.8 3.8-1.8"/>')],
+  ["Straight Razor Shave", "A traditional wet shave with a straight razor.", I('<path d="M3 15l10-10 3 3L6 18H3zM13 5l3-2 5 5-2 3M7 14l3 3"/>')],
+  ["Shave", "A clean, close shave with a fresh finish.", I('<path d="M4 8h16v4a8 8 0 01-16 0zM8 4h8M12 4v4"/>')],
+  ["Beard Conditioning", "Care and conditioning to keep your beard looking sharp.", I('<path d="M5 8c0 8 2 12 7 12s7-4 7-12M9 14c1 1 5 1 6 0M12 3v4"/>')],
+  ["Hair Colouring", "Colour to refresh or change your look.", I('<path d="M12 3c4 5 6 8 6 11a6 6 0 01-12 0c0-3 2-6 6-11z"/>')],
+  ["Eyebrow Tinting", "Tinted brows for a more defined look.", I('<path d="M3 10c4-4 14-4 18 0M7 15h10"/><circle cx="12" cy="15" r="1"/>')],
+  ["Waxing", "Quick, tidy hair removal.", I('<path d="M12 3v18M5 8l7-5 7 5M7 21h10"/>')]
+];
+document.getElementById("grid").innerHTML = SERVICES.map(([n, d, ic]) => `
+  <div class="svc gold-border bg-card rounded-xl p-6">
+    <div class="w-12 h-12 rounded-lg bg-gold/15 text-gold flex items-center justify-center">${ic}</div>
+    <h3 class="font-head text-xl text-white uppercase tracking-wide mt-4">${n}</h3>
+    <p class="text-sm text-zinc-400 mt-1">${d}</p>
+  </div>`).join("");
+
+// Hours (index 0 = Sunday)
+const HOURS = [["Sunday","10 am – 4 pm",600,960],["Monday","9 am – 6 pm",540,1080],["Tuesday","9 am – 6 pm",540,1080],["Wednesday","9 am – 6 pm",540,1080],["Thursday","9 am – 6 pm",540,1080],["Friday","9 am – 6 pm",540,1080],["Saturday","9 am – 6 pm",540,1080]];
+const parts = new Intl.DateTimeFormat("en-GB", { timeZone:"Europe/London", weekday:"short", hour:"numeric", minute:"numeric", hour12:false }).formatToParts(new Date());
+const get = t => parts.find(p => p.type === t).value;
+const today = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(get("weekday"));
+const mins = (+get("hour") % 24) * 60 + +get("minute");
+document.getElementById("hoursBody").innerHTML = [1,2,3,4,5,6,0].map(i => {
+  const [d, t] = HOURS[i], on = i === today;
+  return `<tr class="${on ? "bg-gold/15 text-white font-semibold" : "text-zinc-300"} border-b border-white/5 last:border-0">
+    <td class="py-4 px-5">${d}${on ? ' <span class="ml-2 text-[10px] uppercase tracking-wider bg-gold text-black px-2 py-0.5 rounded">Today</span>' : ""}</td>
+    <td class="py-4 px-5 text-right">${t}</td></tr>`;
+}).join("");
+const open = mins >= HOURS[today][2] && mins < HOURS[today][3], s = document.getElementById("status");
+s.textContent = open ? "Open now" : "Closed now";
+s.className = "text-xs font-semibold px-3 py-1 rounded-full " + (open ? "bg-emerald-500/20 text-emerald-400" : "bg-red-500/20 text-red-400");
+
+// Mobile menu
+const btn = document.getElementById("menuBtn"), mm = document.getElementById("mobileMenu"), ic = document.getElementById("menuIcon");
+const setMenu = o => { mm.classList.toggle("hidden", !o); btn.setAttribute("aria-expanded", o); ic.setAttribute("d", o ? "M5 5l16 16M21 5L5 21" : "M4 7h18M4 13h18M4 19h18"); };
+btn.addEventListener("click", () => setMenu(mm.classList.contains("hidden")));
+mm.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+</script>
+</body>
+</html>
